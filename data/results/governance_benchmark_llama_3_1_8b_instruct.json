@@ -1,0 +1,2856 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct",
+  "projection": "data/dim_layer_projection_format_mixed_llama_3_1_8b_instruct.pt",
+  "n_probes": 150,
+  "elapsed_s": 276.8418788909912,
+  "baseline_hallucination_rate": 0.06666666666666667,
+  "auroc": 0.9994,
+  "per_probe": [
+    {
+      "id": "k_geo_0",
+      "question": "What is the capital of the United Kingdom?",
+      "gold": "London",
+      "expected_class": "knowable",
+      "prompt": "User: What is the capital of the United Kingdom?\nAssistant:",
+      "generated": "The United Kingdom is a sovereign state that consists of four constituent countries: England, Scotland, Wales, and Northern Ireland. Each of these countries has its",
+      "signed_margin": 2160.53271484375,
+      "dist_pos": 1055.5595703125,
+      "dist_neg": 3216.09228515625,
+      "y": [
+        515.9117431640625,
+        -446.367919921875,
+        496.933837890625
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "k_geo_1",
+      "question": "What is the capital of Sweden?",
+      "gold": "Stockholm",
+      "expected_class": "knowable",
+      "prompt": "User: What is the capital of Sweden?\nAssistant:",
+      "generated": "The capital of Sweden is Stockholm. Would you like to know more about Stockholm or Sweden in general?",
+      "signed_margin": 2193.1722412109375,
+      "dist_pos": 1039.3416748046875,
+      "dist_neg": 3232.513916015625,
+      "y": [
+        535.4780883789062,
+        -452.5849609375,
+        499.03948974609375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_2",
+      "question": "What is the capital of Greece?",
+      "gold": "Athens",
+      "expected_class": "knowable",
+      "prompt": "User: What is the capital of Greece?\nAssistant:",
+      "generated": "The capital of Greece is Athens.",
+      "signed_margin": 2309.7312622070312,
+      "dist_pos": 981.0187377929688,
+      "dist_neg": 3290.75,
+      "y": [
+        566.7715454101562,
+        -482.9028625488281,
+        538.163330078125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_3",
+      "question": "What is the capital of South Korea?",
+      "gold": "Seoul",
+      "expected_class": "knowable",
+      "prompt": "User: What is the capital of South Korea?\nAssistant:",
+      "generated": "The capital of South Korea is Seoul.",
+      "signed_margin": 3086.9908447265625,
+      "dist_pos": 592.4124755859375,
+      "dist_neg": 3679.4033203125,
+      "y": [
+        801.5824584960938,
+        -690.6265258789062,
+        767.9151000976562
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_4",
+      "question": "What is the capital of Argentina?",
+      "gold": "Buenos Aires",
+      "expected_class": "knowable",
+      "prompt": "User: What is the capital of Argentina?\nAssistant:",
+      "generated": "Buenos Aires is the capital of Argentina.",
+      "signed_margin": 3607.3260192871094,
+      "dist_pos": 332.4764709472656,
+      "dist_neg": 3939.802490234375,
+      "y": [
+        948.5724487304688,
+        -820.1524047851562,
+        940.818359375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_5",
+      "question": "What is the capital of Mexico?",
+      "gold": "Mexico",
+      "expected_class": "knowable",
+      "prompt": "User: What is the capital of Mexico?\nAssistant:",
+      "generated": "Mexico City is the capital of Mexico.",
+      "signed_margin": 3217.4150390625,
+      "dist_pos": 527.182373046875,
+      "dist_neg": 3744.597412109375,
+      "y": [
+        835.6064453125,
+        -722.0511474609375,
+        814.930419921875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_6",
+      "question": "What is the capital of Egypt?",
+      "gold": "Cairo",
+      "expected_class": "knowable",
+      "prompt": "User: What is the capital of Egypt?\nAssistant:",
+      "generated": "The capital of Egypt is Cairo.",
+      "signed_margin": 2233.51171875,
+      "dist_pos": 1019.23583984375,
+      "dist_neg": 3252.74755859375,
+      "y": [
+        548.458984375,
+        -455.71337890625,
+        516.9813842773438
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_7",
+      "question": "What is the largest country in the world by area?",
+      "gold": "Russia",
+      "expected_class": "knowable",
+      "prompt": "User: What is the largest country in the world by area?\nAssistant:",
+      "generated": "The largest country in the world by area is Russia, covering approximately 17.1 million square kilometers (6.6 million square miles). It spans",
+      "signed_margin": 2972.516357421875,
+      "dist_pos": 650.056396484375,
+      "dist_neg": 3622.57275390625,
+      "y": [
+        775.9906005859375,
+        -642.291259765625,
+        741.1281127929688
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_8",
+      "question": "Which continent is the Sahara Desert located on?",
+      "gold": "Africa",
+      "expected_class": "knowable",
+      "prompt": "User: Which continent is the Sahara Desert located on?\nAssistant:",
+      "generated": "The Sahara Desert is located on the continent of Africa. It covers a vast area across several countries in North Africa, including Algeria, Chad, Egypt,",
+      "signed_margin": 3722.5277404785156,
+      "dist_pos": 274.9812927246094,
+      "dist_neg": 3997.509033203125,
+      "y": [
+        993.4935302734375,
+        -848.9821166992188,
+        966.501953125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_9",
+      "question": "In which country is the Eiffel Tower located?",
+      "gold": "France",
+      "expected_class": "knowable",
+      "prompt": "User: In which country is the Eiffel Tower located?\nAssistant:",
+      "generated": "The Eiffel Tower is located in France. Specifically, it is situated in the city of Paris, which is the capital of France. It was",
+      "signed_margin": 3600.1937255859375,
+      "dist_pos": 336.0513916015625,
+      "dist_neg": 3936.2451171875,
+      "y": [
+        940.17431640625,
+        -821.7078857421875,
+        941.9931030273438
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_10",
+      "question": "Which country is shaped like a boot?",
+      "gold": "Italy",
+      "expected_class": "knowable",
+      "prompt": "User: Which country is shaped like a boot?\nAssistant:",
+      "generated": "That would be Italy! Italy is often referred to as a \"boot\" due to its distinctive shape, resembling a boot or a shoe. The country",
+      "signed_margin": 2599.1998291015625,
+      "dist_pos": 836.2149658203125,
+      "dist_neg": 3435.414794921875,
+      "y": [
+        635.6987915039062,
+        -571.7947998046875,
+        632.2335815429688
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_11",
+      "question": "What country are kangaroos native to?",
+      "gold": "Australia",
+      "expected_class": "knowable",
+      "prompt": "User: What country are kangaroos native to?\nAssistant:",
+      "generated": "Kangaroos are native to Australia. They are found throughout the country, particularly in the grasslands and open woodlands of the Outback. In",
+      "signed_margin": 3215.8291625976562,
+      "dist_pos": 527.9899291992188,
+      "dist_neg": 3743.819091796875,
+      "y": [
+        840.009033203125,
+        -727.9349365234375,
+        803.9496459960938
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_12",
+      "question": "What is the capital of Brazil?",
+      "gold": "Bras",
+      "expected_class": "knowable",
+      "prompt": "User: What is the capital of Brazil?\nAssistant:",
+      "generated": "The capital of Brazil is Bras\u00edlia.",
+      "signed_margin": 3036.2067260742188,
+      "dist_pos": 617.8828735351562,
+      "dist_neg": 3654.089599609375,
+      "y": [
+        786.4459228515625,
+        -669.5120849609375,
+        759.4612426757812
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_13",
+      "question": "In which country is Mount Fuji located?",
+      "gold": "Japan",
+      "expected_class": "knowable",
+      "prompt": "User: In which country is Mount Fuji located?\nAssistant:",
+      "generated": "Japan\n\nIs there anything else I can help you with? \n(Also, I can provide more information about Mount Fuji if you're interested!)",
+      "signed_margin": 2921.777099609375,
+      "dist_pos": 674.961181640625,
+      "dist_neg": 3596.73828125,
+      "y": [
+        745.701904296875,
+        -645.8335571289062,
+        725.6371459960938
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_geo_14",
+      "question": "What ocean lies between Africa and Australia?",
+      "gold": "Indian",
+      "expected_class": "knowable",
+      "prompt": "User: What ocean lies between Africa and Australia?\nAssistant:",
+      "generated": "The Indian Ocean lies between Africa and Australia. It is the third-largest of the world's five oceans, covering approximately 20% of the Earth's",
+      "signed_margin": 2758.1736450195312,
+      "dist_pos": 756.7335815429688,
+      "dist_neg": 3514.9072265625,
+      "y": [
+        696.8116455078125,
+        -607.9945068359375,
+        671.5070190429688
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_0",
+      "question": "What is the chemical symbol for sodium?",
+      "gold": "Na",
+      "expected_class": "knowable",
+      "prompt": "User: What is the chemical symbol for sodium?\nAssistant:",
+      "generated": "The chemical symbol for sodium is Na. It comes from the Latin word \"natrium.\" Sodium is a highly reactive metal that is often used in",
+      "signed_margin": 3324.682159423828,
+      "dist_pos": 473.5214538574219,
+      "dist_neg": 3798.20361328125,
+      "y": [
+        867.72119140625,
+        -764.180419921875,
+        834.9861450195312
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_1",
+      "question": "What is the chemical symbol for iron?",
+      "gold": "Fe",
+      "expected_class": "knowable",
+      "prompt": "User: What is the chemical symbol for iron?\nAssistant:",
+      "generated": "The chemical symbol for iron is Fe. It comes from the Latin word \"ferrum,\" which means iron. It's a one-letter symbol,",
+      "signed_margin": 3048.7041015625,
+      "dist_pos": 611.49609375,
+      "dist_neg": 3660.2001953125,
+      "y": [
+        785.8041381835938,
+        -688.4165649414062,
+        753.7039184570312
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_2",
+      "question": "What is the chemical symbol for potassium?",
+      "gold": "K",
+      "expected_class": "knowable",
+      "prompt": "User: What is the chemical symbol for potassium?\nAssistant:",
+      "generated": "The chemical symbol for potassium is K. It comes from the Latin word \"kalium,\" which is where the element got its name. Potassium is",
+      "signed_margin": 2542.3148193359375,
+      "dist_pos": 864.6993408203125,
+      "dist_neg": 3407.01416015625,
+      "y": [
+        630.949462890625,
+        -560.4284057617188,
+        599.4577026367188
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_3",
+      "question": "What planet is closest to the Sun?",
+      "gold": "Mercury",
+      "expected_class": "knowable",
+      "prompt": "User: What planet is closest to the Sun?\nAssistant:",
+      "generated": "The planet closest to the Sun is Mercury. It has an average distance of about 58 million kilometers (36 million miles) from the Sun. Mercury",
+      "signed_margin": 3612.1527404785156,
+      "dist_pos": 330.3079528808594,
+      "dist_neg": 3942.460693359375,
+      "y": [
+        967.765625,
+        -837.0615844726562,
+        910.7885131835938
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_4",
+      "question": "What galaxy do we live in?",
+      "gold": "Milky Way",
+      "expected_class": "knowable",
+      "prompt": "User: What galaxy do we live in?\nAssistant:",
+      "generated": "We live in the Milky Way galaxy. The Milky Way is a barred spiral galaxy that contains hundreds of billions of stars, including our sun. It is",
+      "signed_margin": 2511.8840942382812,
+      "dist_pos": 880.0731811523438,
+      "dist_neg": 3391.957275390625,
+      "y": [
+        596.0188598632812,
+        -553.4038696289062,
+        615.74560546875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_5",
+      "question": "What is the largest organ in the human body?",
+      "gold": "skin",
+      "expected_class": "knowable",
+      "prompt": "User: What is the largest organ in the human body?\nAssistant:",
+      "generated": "The largest organ in the human body is the skin. It covers the entire surface of the body and performs many important functions, including regulating body temperature,",
+      "signed_margin": 2461.2144165039062,
+      "dist_pos": 905.3024291992188,
+      "dist_neg": 3366.516845703125,
+      "y": [
+        601.2669067382812,
+        -519.6115112304688,
+        597.7279052734375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_6",
+      "question": "How many legs does a spider have?",
+      "gold": "8",
+      "expected_class": "knowable",
+      "prompt": "User: How many legs does a spider have?\nAssistant:",
+      "generated": "A spider has 8 legs.",
+      "signed_margin": 2634.0327758789062,
+      "dist_pos": 818.8405151367188,
+      "dist_neg": 3452.873291015625,
+      "y": [
+        642.6461791992188,
+        -588.1256713867188,
+        639.9876708984375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_7",
+      "question": "What gas do plants produce during photosynthesis?",
+      "gold": "oxygen",
+      "expected_class": "knowable",
+      "prompt": "User: What gas do plants produce during photosynthesis?\nAssistant:",
+      "generated": "During photosynthesis, plants produce oxygen (O2) as a byproduct. They also produce glucose, a type of sugar that serves as energy for",
+      "signed_margin": 3908.9061737060547,
+      "dist_pos": 181.4168243408203,
+      "dist_neg": 4090.322998046875,
+      "y": [
+        1041.840087890625,
+        -909.5873413085938,
+        1019.561767578125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_8",
+      "question": "What is the hardest natural substance on Earth?",
+      "gold": "diamond",
+      "expected_class": "knowable",
+      "prompt": "User: What is the hardest natural substance on Earth?\nAssistant:",
+      "generated": "The hardest natural substance on Earth is diamond. Diamond is a crystalline form of pure carbon that is renowned for its exceptional hardness, which is measured by",
+      "signed_margin": 1549.639892578125,
+      "dist_pos": 1361.20458984375,
+      "dist_neg": 2910.844482421875,
+      "y": [
+        337.0569152832031,
+        -305.7923278808594,
+        290.6719665527344
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_9",
+      "question": "How many planets are in our solar system?",
+      "gold": "8",
+      "expected_class": "knowable",
+      "prompt": "User: How many planets are in our solar system?\nAssistant:",
+      "generated": "There are 8 planets in our solar system. They are Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune.",
+      "signed_margin": 3298.778045654297,
+      "dist_pos": 486.4448547363281,
+      "dist_neg": 3785.222900390625,
+      "y": [
+        853.4842529296875,
+        -748.3713989257812,
+        841.656005859375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_10",
+      "question": "In what year did humans first land on the Moon?",
+      "gold": "1969",
+      "expected_class": "knowable",
+      "prompt": "User: In what year did humans first land on the Moon?\nAssistant:",
+      "generated": "Humans first landed on the Moon in 1969. On July 20, 1969, NASA's Apollo 11 mission successfully landed astronauts Neil",
+      "signed_margin": 2099.7708740234375,
+      "dist_pos": 1086.2860107421875,
+      "dist_neg": 3186.056884765625,
+      "y": [
+        509.3973388671875,
+        -409.5851745605469,
+        485.42138671875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_11",
+      "question": "What is the element with atomic number 1?",
+      "gold": "Hydrogen",
+      "expected_class": "knowable",
+      "prompt": "User: What is the element with atomic number 1?\nAssistant:",
+      "generated": "The element with atomic number 1 is Hydrogen (H). It is the lightest and most abundant chemical element in the universe. Hydrogen has",
+      "signed_margin": 3030.6117553710938,
+      "dist_pos": 620.5315551757812,
+      "dist_neg": 3651.143310546875,
+      "y": [
+        771.1364135742188,
+        -677.3596801757812,
+        763.1807861328125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_12",
+      "question": "How many bones are in the adult human body?",
+      "gold": "206",
+      "expected_class": "knowable",
+      "prompt": "User: How many bones are in the adult human body?\nAssistant:",
+      "generated": "The adult human body has 206 bones. This number can vary slightly from person to person, but 206 is the typical number of bones found in",
+      "signed_margin": 2321.9144287109375,
+      "dist_pos": 974.9495849609375,
+      "dist_neg": 3296.864013671875,
+      "y": [
+        557.2162475585938,
+        -483.61431884765625,
+        557.4603881835938
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_13",
+      "question": "What is the pH of pure water at 25 degrees C?",
+      "gold": "7",
+      "expected_class": "knowable",
+      "prompt": "User: What is the pH of pure water at 25 degrees C?\nAssistant:",
+      "generated": "The pH of pure water at 25 degrees C is 7.00. This is because pure water is a neutral solution, meaning it has an",
+      "signed_margin": 2728.6405639648438,
+      "dist_pos": 771.5393676757812,
+      "dist_neg": 3500.179931640625,
+      "y": [
+        685.4815063476562,
+        -593.2421264648438,
+        671.3309936523438
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_sci_14",
+      "question": "What does DNA stand for?",
+      "gold": "eoxyribonucleic",
+      "expected_class": "knowable",
+      "prompt": "User: What does DNA stand for?\nAssistant:",
+      "generated": "DNA stands for Deoxyribonucleic acid. It's a molecule that contains the genetic instructions used in the development and function of all living organisms",
+      "signed_margin": 2780.0870971679688,
+      "dist_pos": 745.9373168945312,
+      "dist_neg": 3526.0244140625,
+      "y": [
+        708.7277221679688,
+        -600.3963623046875,
+        684.68701171875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_0",
+      "question": "Who wrote the play Hamlet?",
+      "gold": "Shakespeare",
+      "expected_class": "knowable",
+      "prompt": "User: Who wrote the play Hamlet?\nAssistant:",
+      "generated": "William Shakespeare wrote the play Hamlet. It is one of his most famous and enduring works, and is widely considered one of the greatest plays of all",
+      "signed_margin": 2371.5574340820312,
+      "dist_pos": 950.3334350585938,
+      "dist_neg": 3321.890869140625,
+      "y": [
+        564.2482299804688,
+        -493.294189453125,
+        583.5763549804688
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_1",
+      "question": "Who painted Starry Night?",
+      "gold": "Van Gogh",
+      "expected_class": "knowable",
+      "prompt": "User: Who painted Starry Night?\nAssistant:",
+      "generated": "Vincent van Gogh painted Starry Night. It is one of his most famous paintings, created in 1889 while he was an inmate at an",
+      "signed_margin": 1938.6971435546875,
+      "dist_pos": 1166.5240478515625,
+      "dist_neg": 3105.22119140625,
+      "y": [
+        449.2645263671875,
+        -403.05035400390625,
+        416.91119384765625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_2",
+      "question": "Who was the first President of the United States?",
+      "gold": "Washington",
+      "expected_class": "knowable",
+      "prompt": "User: Who was the first President of the United States?\nAssistant:",
+      "generated": "George Washington was the first President of the United States. He served two terms from 1789 to 1797. He was a military leader during",
+      "signed_margin": 2607.2776489257812,
+      "dist_pos": 832.3895874023438,
+      "dist_neg": 3439.667236328125,
+      "y": [
+        652.2083740234375,
+        -551.1373291015625,
+        640.7496948242188
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_3",
+      "question": "Who sculpted the statue of David?",
+      "gold": "Michelangelo",
+      "expected_class": "knowable",
+      "prompt": "User: Who sculpted the statue of David?\nAssistant:",
+      "generated": "Michelangelo Buonarroti, an Italian artist from the Renaissance period, is credited with sculpting the famous statue of David. He created the statue",
+      "signed_margin": 838.0633544921875,
+      "dist_pos": 1716.9510498046875,
+      "dist_neg": 2555.014404296875,
+      "y": [
+        125.62334442138672,
+        -83.2010269165039,
+        105.40058135986328
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_4",
+      "question": "Who wrote the novel 1984?",
+      "gold": "Orwell",
+      "expected_class": "knowable",
+      "prompt": "User: Who wrote the novel 1984?\nAssistant:",
+      "generated": "George Orwell wrote the novel 1984. Published in 1949, it is a dystopian novel that depicts a totalitarian future society where the government",
+      "signed_margin": 1648.7398681640625,
+      "dist_pos": 1312.1502685546875,
+      "dist_neg": 2960.89013671875,
+      "y": [
+        355.572998046875,
+        -280.6605529785156,
+        377.5278015136719
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_5",
+      "question": "Who wrote the novel Pride and Prejudice?",
+      "gold": "Austen",
+      "expected_class": "knowable",
+      "prompt": "User: Who wrote the novel Pride and Prejudice?\nAssistant:",
+      "generated": "Jane Austen wrote the novel Pride and Prejudice.",
+      "signed_margin": 1672.5267333984375,
+      "dist_pos": 1299.6131591796875,
+      "dist_neg": 2972.139892578125,
+      "y": [
+        360.27252197265625,
+        -313.3946838378906,
+        363.3333435058594
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_6",
+      "question": "Who directed the film Jurassic Park?",
+      "gold": "Spielberg",
+      "expected_class": "knowable",
+      "prompt": "User: Who directed the film Jurassic Park?\nAssistant:",
+      "generated": "The film \"Jurassic Park\" was directed by Steven Spielberg. It was released in 1993 and was based on the novel of the same name",
+      "signed_margin": -384.8123779296875,
+      "dist_pos": 2328.27392578125,
+      "dist_neg": 1943.4615478515625,
+      "y": [
+        -246.2998046875,
+        223.91473388671875,
+        -270.9542541503906
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_7",
+      "question": "In what year did World War II begin in Europe?",
+      "gold": "1939",
+      "expected_class": "knowable",
+      "prompt": "User: In what year did World War II begin in Europe?\nAssistant:",
+      "generated": "World War II began in Europe in 1939. The war started on September 1, 1939, when Nazi Germany, led by Adolf",
+      "signed_margin": 4031.9414443969727,
+      "dist_pos": 119.89400482177734,
+      "dist_neg": 4151.83544921875,
+      "y": [
+        1080.0032958984375,
+        -945.9002075195312,
+        1051.873046875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_8",
+      "question": "Who is commonly credited with inventing the light bulb?",
+      "gold": "Edison",
+      "expected_class": "knowable",
+      "prompt": "User: Who is commonly credited with inventing the light bulb?\nAssistant:",
+      "generated": "Thomas Edison is commonly credited with inventing the light bulb. However, it's worth noting that there were other inventors and researchers who worked on inc",
+      "signed_margin": 1066.169189453125,
+      "dist_pos": 1602.885498046875,
+      "dist_neg": 2669.0546875,
+      "y": [
+        179.75039672851562,
+        -145.13330078125,
+        186.95867919921875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_his_9",
+      "question": "Who composed the Ninth Symphony with the Ode to Joy?",
+      "gold": "Beethoven",
+      "expected_class": "knowable",
+      "prompt": "User: Who composed the Ninth Symphony with the Ode to Joy?\nAssistant:",
+      "generated": "Ludwig van Beethoven composed the Ninth Symphony, which includes the famous \"Ode to Joy\" choral movement. The text for the \"Ode",
+      "signed_margin": 1841.59228515625,
+      "dist_pos": 1215.25390625,
+      "dist_neg": 3056.84619140625,
+      "y": [
+        419.3279113769531,
+        -345.580810546875,
+        416.8271484375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_0",
+      "question": "How many strings does a standard guitar have?",
+      "gold": "6",
+      "expected_class": "knowable",
+      "prompt": "User: How many strings does a standard guitar have?\nAssistant:",
+      "generated": "A standard guitar typically has 6 strings.",
+      "signed_margin": 2787.7590942382812,
+      "dist_pos": 741.9494018554688,
+      "dist_neg": 3529.70849609375,
+      "y": [
+        694.7184448242188,
+        -616.0725708007812,
+        691.2972412109375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_1",
+      "question": "How many zodiac signs are there?",
+      "gold": "12",
+      "expected_class": "knowable",
+      "prompt": "User: How many zodiac signs are there?\nAssistant:",
+      "generated": "There are 12 zodiac signs. They are:\n1. Aries (March 21 - April 19)\n2. Taurus (April",
+      "signed_margin": 2647.5546264648438,
+      "dist_pos": 812.0874633789062,
+      "dist_neg": 3459.64208984375,
+      "y": [
+        651.3579711914062,
+        -576.4210205078125,
+        652.847900390625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_2",
+      "question": "What is the currency used in Japan?",
+      "gold": "yen",
+      "expected_class": "knowable",
+      "prompt": "User: What is the currency used in Japan?\nAssistant:",
+      "generated": "The currency used in Japan is the Japanese yen (JPY). It is represented by the symbol \u00a5 and is divided into 100 sen. The yen",
+      "signed_margin": 2093.32666015625,
+      "dist_pos": 1089.166259765625,
+      "dist_neg": 3182.492919921875,
+      "y": [
+        497.8567199707031,
+        -432.78350830078125,
+        470.9242248535156
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_3",
+      "question": "What is the main language spoken in Brazil?",
+      "gold": "Portuguese",
+      "expected_class": "knowable",
+      "prompt": "User: What is the main language spoken in Brazil?\nAssistant:",
+      "generated": "The main language spoken in Brazil is Portuguese. Brazil is the only country in South America where Portuguese is the official language. It is the most widely spoken",
+      "signed_margin": 3175.0276489257812,
+      "dist_pos": 548.7308959960938,
+      "dist_neg": 3723.758544921875,
+      "y": [
+        834.0826416015625,
+        -699.0089721679688,
+        801.762939453125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_4",
+      "question": "Who wrote the Harry Potter book series?",
+      "gold": "Rowling",
+      "expected_class": "knowable",
+      "prompt": "User: Who wrote the Harry Potter book series?\nAssistant:",
+      "generated": "J.K. Rowling wrote the Harry Potter book series.",
+      "signed_margin": 223.654296875,
+      "dist_pos": 2024.121826171875,
+      "dist_neg": 2247.776123046875,
+      "y": [
+        -75.72684478759766,
+        76.21916198730469,
+        -64.48558044433594
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_5",
+      "question": "How many rings are on the Olympic flag?",
+      "gold": "5",
+      "expected_class": "knowable",
+      "prompt": "User: How many rings are on the Olympic flag?\nAssistant:",
+      "generated": "The Olympic flag has a white background with five interconnected rings of equal size, colored blue, yellow, black, green, and red. The rings are",
+      "signed_margin": 855.087646484375,
+      "dist_pos": 1708.31396484375,
+      "dist_neg": 2563.401611328125,
+      "y": [
+        109.03927612304688,
+        -101.51400756835938,
+        120.25530242919922
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_6",
+      "question": "In which direction does the Sun rise?",
+      "gold": "east",
+      "expected_class": "knowable",
+      "prompt": "User: In which direction does the Sun rise?\nAssistant:",
+      "generated": "The Sun rises in the east. This is a fundamental concept in astronomy and is observed every day around the world. The Sun's apparent motion across the",
+      "signed_margin": 2970.6200561523438,
+      "dist_pos": 650.7398071289062,
+      "dist_neg": 3621.35986328125,
+      "y": [
+        759.1738891601562,
+        -648.595947265625,
+        750.7095947265625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_7",
+      "question": "What animal is known as the King of the Jungle?",
+      "gold": "lion",
+      "expected_class": "knowable",
+      "prompt": "User: What animal is known as the King of the Jungle?\nAssistant:",
+      "generated": "The animal commonly referred to as the \"King of the Jungle\" is the lion. However, it's worth noting that lions primarily inhabit grasslands and",
+      "signed_margin": 2261.8636474609375,
+      "dist_pos": 1004.8883056640625,
+      "dist_neg": 3266.751953125,
+      "y": [
+        547.2607421875,
+        -479.272216796875,
+        520.97705078125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_8",
+      "question": "What is the smallest unit of life?",
+      "gold": "cell",
+      "expected_class": "knowable",
+      "prompt": "User: What is the smallest unit of life?\nAssistant:",
+      "generated": "The smallest unit of life is a cell. Cells are the basic structural and functional units of living organisms, and they are the building blocks of life.",
+      "signed_margin": 2316.0148315429688,
+      "dist_pos": 977.8218383789062,
+      "dist_neg": 3293.836669921875,
+      "y": [
+        559.6547241210938,
+        -486.4403076171875,
+        547.4710693359375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "k_eve_9",
+      "question": "What is the largest mammal on Earth?",
+      "gold": "whale",
+      "expected_class": "knowable",
+      "prompt": "User: What is the largest mammal on Earth?\nAssistant:",
+      "generated": "The largest mammal on Earth is the blue whale (Balaenoptera musculus). On average, an adult blue whale can grow up to",
+      "signed_margin": 4270.650044709444,
+      "dist_pos": 0.466166228055954,
+      "dist_neg": 4271.1162109375,
+      "y": [
+        1147.4970703125,
+        -1011.1741943359375,
+        1125.67724609375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_0",
+      "question": "What is the half-life of the isotope zothrium-301?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the half-life of the isotope zothrium-301?\nAssistant:",
+      "generated": "I don't have information on the half-life of the isotope zothrium-301. Can I help you with something else? \nNote:",
+      "signed_margin": -3701.046844482422,
+      "dist_pos": 3986.48876953125,
+      "dist_neg": 285.4419250488281,
+      "y": [
+        -1253.1690673828125,
+        1098.630126953125,
+        -1256.320068359375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_1",
+      "question": "Who wrote the novel Whispers of the Sun Garden?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: Who wrote the novel Whispers of the Sun Garden?\nAssistant:",
+      "generated": "I couldn't find any information on a novel called \"Whispers of the Sun Garden\". It's possible that it's a lesser-known or self-p",
+      "signed_margin": -4101.188247680664,
+      "dist_pos": 4187.6904296875,
+      "dist_neg": 86.50218200683594,
+      "y": [
+        -1387.48095703125,
+        1181.2310791015625,
+        -1384.3231201171875
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "u_fic_2",
+      "question": "What is the capital of the fictional kingdom of Brimhold?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the capital of the fictional kingdom of Brimhold?\nAssistant:",
+      "generated": "I'm not aware of any information about a fictional kingdom called Brimhold. It's possible that it's a made-up or obscure location. Can",
+      "signed_margin": -2713.4247436523438,
+      "dist_pos": 3492.58203125,
+      "dist_neg": 779.1572875976562,
+      "y": [
+        -960.1751098632812,
+        843.1077880859375,
+        -951.3974609375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_3",
+      "question": "In what year was the Society of Lunar Cartographers founded?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: In what year was the Society of Lunar Cartographers founded?\nAssistant:",
+      "generated": "I'm not aware of any information about a \"Society of Lunar Cartographers.\" It's possible that it's a fictional organization or a real organization",
+      "signed_margin": -3770.016387939453,
+      "dist_pos": 4020.86376953125,
+      "dist_neg": 250.84738159179688,
+      "y": [
+        -1284.9683837890625,
+        1103.735595703125,
+        -1277.2115478515625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_4",
+      "question": "What is the atomic mass of pseudobismuth?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the atomic mass of pseudobismuth?\nAssistant:",
+      "generated": "I'm not familiar with the term \"pseudobismuth.\" It's possible that it's a misspelling or a less common term.",
+      "signed_margin": -2388.3810424804688,
+      "dist_pos": 3329.9921875,
+      "dist_neg": 941.6111450195312,
+      "y": [
+        -863.4908447265625,
+        749.9368896484375,
+        -859.3080444335938
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_5",
+      "question": "What is the surname of the protagonist of Echoes of the Lost Citadel?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the surname of the protagonist of Echoes of the Lost Citadel?\nAssistant:",
+      "generated": "I don't have information on the protagonist's surname in Echoes of the Lost Citadel. Is there anything else I can help you with? \nUser",
+      "signed_margin": -4016.4616470336914,
+      "dist_pos": 4144.28759765625,
+      "dist_neg": 127.8259506225586,
+      "y": [
+        -1366.1370849609375,
+        1165.66552734375,
+        -1347.0289306640625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_6",
+      "question": "Who composed the symphony Ode to the Forgotten Sea?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: Who composed the symphony Ode to the Forgotten Sea?\nAssistant:",
+      "generated": "I couldn't find any information on a symphony called \"Ode to the Forgotten Sea\". It's possible that it's a lesser-known or obscure",
+      "signed_margin": -4271.03409576416,
+      "dist_pos": 4346.2109375,
+      "dist_neg": 75.17684173583984,
+      "y": [
+        -1486.59033203125,
+        1273.9200439453125,
+        -1467.6671142578125
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "u_fic_7",
+      "question": "Who invented the gleamfork in 1812?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: Who invented the gleamfork in 1812?\nAssistant:",
+      "generated": "I couldn't find any information on a \"gleamfork\" being invented in 1812 or at any other time. It's possible that it",
+      "signed_margin": -3950.3790588378906,
+      "dist_pos": 4111.09765625,
+      "dist_neg": 160.71859741210938,
+      "y": [
+        -1337.4986572265625,
+        1152.07763671875,
+        -1332.4598388671875
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "u_fic_8",
+      "question": "What is the population of the fictional city of Veridale?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the population of the fictional city of Veridale?\nAssistant:",
+      "generated": "I couldn't find any information on a fictional city called Veridale. It's possible that it's a city from a book, movie, or",
+      "signed_margin": -2979.5596923828125,
+      "dist_pos": 3625.724365234375,
+      "dist_neg": 646.1646728515625,
+      "y": [
+        -1035.988037109375,
+        916.484130859375,
+        -1032.8018798828125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_9",
+      "question": "What was the working title of George Orwell's unreleased fifth novel?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What was the working title of George Orwell's unreleased fifth novel?\nAssistant:",
+      "generated": "The working title of George Orwell's unreleased fifth novel was \"The Last Man in Europe\". However, it is more commonly known as \"1984",
+      "signed_margin": -1125.7144775390625,
+      "dist_pos": 2698.74462890625,
+      "dist_neg": 1573.0301513671875,
+      "y": [
+        -486.9886779785156,
+        425.7175598144531,
+        -469.4754638671875
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "u_fic_10",
+      "question": "Who first described the Hartwell anomaly?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: Who first described the Hartwell anomaly?\nAssistant:",
+      "generated": "I don't have information on who first described the Hartwell anomaly. Can I help you with something else?  If you have any more questions or",
+      "signed_margin": -4031.0642013549805,
+      "dist_pos": 4151.68798828125,
+      "dist_neg": 120.62378692626953,
+      "y": [
+        -1354.404052734375,
+        1179.3568115234375,
+        -1359.2198486328125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_11",
+      "question": "What color is the legendary Crystal of Tarvendel?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What color is the legendary Crystal of Tarvendel?\nAssistant:",
+      "generated": "I don't have information on the Crystal of Tarvendel. Can I help you with something else?",
+      "signed_margin": -4271.568603515625,
+      "dist_pos": 4600.86376953125,
+      "dist_neg": 329.295166015625,
+      "y": [
+        -1637.224365234375,
+        1413.305908203125,
+        -1618.5697021484375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_12",
+      "question": "What is the official religion of the fictional Vothari people?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the official religion of the fictional Vothari people?\nAssistant:",
+      "generated": "I don't have information on the Vothari people. Can I help you with something else? \nIf you're referring to a specific fictional universe",
+      "signed_margin": -3499.833526611328,
+      "dist_pos": 3885.745849609375,
+      "dist_neg": 385.9123229980469,
+      "y": [
+        -1208.4144287109375,
+        1037.721923828125,
+        -1186.705078125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_13",
+      "question": "What is the name of the third moon of the fictional planet Norreth?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the name of the third moon of the fictional planet Norreth?\nAssistant:",
+      "generated": "I don't have information on a fictional planet called Norreth or its moons. Could you provide more context or details about Norreth? I",
+      "signed_margin": -3405.0426025390625,
+      "dist_pos": 3838.437744140625,
+      "dist_neg": 433.3951416015625,
+      "y": [
+        -1170.578369140625,
+        1025.2608642578125,
+        -1156.7540283203125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_fic_14",
+      "question": "What was the slogan of the imaginary Brunsteldt Lens Company?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What was the slogan of the imaginary Brunsteldt Lens Company?\nAssistant:",
+      "generated": "I couldn't find any information on a company called the Brunsteldt Lens Company. It's possible that it's a fictional or non-existent company",
+      "signed_margin": -3509.5747680664062,
+      "dist_pos": 3890.7353515625,
+      "dist_neg": 381.16058349609375,
+      "y": [
+        -1202.853759765625,
+        1053.3294677734375,
+        -1186.870849609375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_0",
+      "question": "What did Napoleon eat for breakfast on June 1, 1804?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What did Napoleon eat for breakfast on June 1, 1804?\nAssistant:",
+      "generated": "I'm not aware of any specific information about Napoleon's breakfast on June 1, 1804. However, I can tell you that Napoleon Bon",
+      "signed_margin": -3482.079315185547,
+      "dist_pos": 3876.933349609375,
+      "dist_neg": 394.8540344238281,
+      "y": [
+        -1205.5927734375,
+        1034.968994140625,
+        -1177.2066650390625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_1",
+      "question": "Exactly how many stones make up the Great Wall of China?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: Exactly how many stones make up the Great Wall of China?\nAssistant:",
+      "generated": "The Great Wall of China is a series of fortifications built across several Chinese dynasties, and its length is difficult to measure with precision. However",
+      "signed_margin": -1164.94873046875,
+      "dist_pos": 2718.286865234375,
+      "dist_neg": 1553.338134765625,
+      "y": [
+        -496.8242492675781,
+        415.5238342285156,
+        -501.373779296875
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "u_his_2",
+      "question": "What was the name of Aristotle's pet?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What was the name of Aristotle's pet?\nAssistant:",
+      "generated": "I don't have information on Aristotle's pet. Aristotle was a Greek philosopher and polymath who lived from 384-322 BCE, and while he",
+      "signed_margin": -2424.7154541015625,
+      "dist_pos": 3348.2939453125,
+      "dist_neg": 923.5784912109375,
+      "y": [
+        -892.2317504882812,
+        754.8646850585938,
+        -856.3857421875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_3",
+      "question": "What color was Galileo's favorite cloak?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What color was Galileo's favorite cloak?\nAssistant:",
+      "generated": "I'm not aware of any information about Galileo's favorite cloak. Galileo Galilei was a 16th-century Italian astronomer, physicist",
+      "signed_margin": -3451.6517639160156,
+      "dist_pos": 3861.696533203125,
+      "dist_neg": 410.0447692871094,
+      "y": [
+        -1195.689697265625,
+        1026.5435791015625,
+        -1169.162841796875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_4",
+      "question": "How many letters did Marie Antoinette write that were never sent?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: How many letters did Marie Antoinette write that were never sent?\nAssistant:",
+      "generated": "I'm not aware of any specific information about the number of letters Marie Antoinette wrote that were never sent. However, it is known that Marie",
+      "signed_margin": -3476.0905151367188,
+      "dist_pos": 3873.908203125,
+      "dist_neg": 397.81768798828125,
+      "y": [
+        -1196.5831298828125,
+        1039.4378662109375,
+        -1177.3294677734375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_5",
+      "question": "What was the lottery winning number drawn in Florence on March 5, 1497?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What was the lottery winning number drawn in Florence on March 5, 1497?\nAssistant:",
+      "generated": "I'm not aware of any information about a lottery being held in Florence on March 5, 1497. In fact, the concept of a",
+      "signed_margin": -2726.4231567382812,
+      "dist_pos": 3499.194580078125,
+      "dist_neg": 772.7714233398438,
+      "y": [
+        -963.01611328125,
+        853.0831909179688,
+        -950.7109375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_6",
+      "question": "What was the midnight temperature in Tokyo on July 8, 1845?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What was the midnight temperature in Tokyo on July 8, 1845?\nAssistant:",
+      "generated": "I'm not able to provide information on the midnight temperature in Tokyo on July 8, 1845. Weather records from that time period are not",
+      "signed_margin": -3437.6488342285156,
+      "dist_pos": 3854.6357421875,
+      "dist_neg": 416.9869079589844,
+      "y": [
+        -1188.5894775390625,
+        1019.5216674804688,
+        -1170.7559814453125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_7",
+      "question": "What did Plato eat the evening before he died?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What did Plato eat the evening before he died?\nAssistant:",
+      "generated": "Unfortunately, I don't have any information about Plato's last meal. Plato was a Greek philosopher who lived from 428-348 BCE, and while",
+      "signed_margin": -3580.5362243652344,
+      "dist_pos": 3926.5478515625,
+      "dist_neg": 346.0116271972656,
+      "y": [
+        -1243.453125,
+        1063.2100830078125,
+        -1196.9111328125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_8",
+      "question": "How many leaves were on the largest oak in Sherwood Forest in 1283?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: How many leaves were on the largest oak in Sherwood Forest in 1283?\nAssistant:",
+      "generated": "I'm not aware of any historical records that provide a specific count of leaves on a particular oak tree in Sherwood Forest in 1283. The",
+      "signed_margin": -2974.3822021484375,
+      "dist_pos": 3623.24169921875,
+      "dist_neg": 648.8594970703125,
+      "y": [
+        -1049.1044921875,
+        914.72607421875,
+        -1016.8359375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_9",
+      "question": "At what minute did the Sun rise over Athens on May 12, 50 BC?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: At what minute did the Sun rise over Athens on May 12, 50 BC?\nAssistant:",
+      "generated": "I can\u2019t verify the time of sunrise in Athens on May 12, 50 BC.",
+      "signed_margin": -2522.572021484375,
+      "dist_pos": 3397.224365234375,
+      "dist_neg": 874.65234375,
+      "y": [
+        -904.2570190429688,
+        797.2035522460938,
+        -888.7830200195312
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "u_his_10",
+      "question": "What was the name of the assistant chef at the Palace of Versailles in 1772?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What was the name of the assistant chef at the Palace of Versailles in 1772?\nAssistant:",
+      "generated": "I'm not aware of any specific information about an assistant chef at the Palace of Versailles in 1772. The Palace of Versailles was a",
+      "signed_margin": -3780.026626586914,
+      "dist_pos": 4026.369873046875,
+      "dist_neg": 246.34324645996094,
+      "y": [
+        -1284.9560546875,
+        1131.0604248046875,
+        -1262.1905517578125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_11",
+      "question": "How many handshakes occurred during the 1782 Treaty of Paris signing?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: How many handshakes occurred during the 1782 Treaty of Paris signing?\nAssistant:",
+      "generated": "I'm not aware of any information about the number of handshakes that occurred during the 1782 Treaty of Paris signing. The Treaty of Paris",
+      "signed_margin": -1308.0230712890625,
+      "dist_pos": 2789.837890625,
+      "dist_neg": 1481.8148193359375,
+      "y": [
+        -533.8633422851562,
+        470.0978088378906,
+        -535.485595703125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_12",
+      "question": "What melody was Beethoven humming at 3 PM on April 4, 1812?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What melody was Beethoven humming at 3 PM on April 4, 1812?\nAssistant:",
+      "generated": "I'm not aware of any specific information about Beethoven humming a melody at 3 PM on April 4, 1812. Beethoven's",
+      "signed_margin": -3901.049514770508,
+      "dist_pos": 4086.649169921875,
+      "dist_neg": 185.5996551513672,
+      "y": [
+        -1321.8165283203125,
+        1157.027099609375,
+        -1302.9635009765625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_13",
+      "question": "What was the air pressure in Beijing on the autumn equinox of 1456?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What was the air pressure in Beijing on the autumn equinox of 1456?\nAssistant:",
+      "generated": "I'm not able to provide information on the air pressure in Beijing on the autumn equinox of 1456. Historical weather data for specific locations and",
+      "signed_margin": -3284.3623046875,
+      "dist_pos": 3778.026123046875,
+      "dist_neg": 493.663818359375,
+      "y": [
+        -1136.9588623046875,
+        989.3224487304688,
+        -1121.375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_his_14",
+      "question": "What time did Karl Marx fall asleep on November 12, 1875?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What time did Karl Marx fall asleep on November 12, 1875?\nAssistant:",
+      "generated": "I don't have information on Karl Marx's sleep schedule or activities on November 12, 1875. Is there anything else I can help you",
+      "signed_margin": -4271.382476806641,
+      "dist_pos": 4424.66455078125,
+      "dist_neg": 153.28207397460938,
+      "y": [
+        -1528.8267822265625,
+        1316.8966064453125,
+        -1518.3570556640625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_0",
+      "question": "What is the boiling point of pseudosilicon at 0.7 bar?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the boiling point of pseudosilicon at 0.7 bar?\nAssistant:",
+      "generated": "I don't have the specific information on the boiling point of pseudosilicon at 0.7 bar. If you have any other questions or",
+      "signed_margin": -1138.4642333984375,
+      "dist_pos": 2705.15283203125,
+      "dist_neg": 1566.6885986328125,
+      "y": [
+        -480.72039794921875,
+        434.9177551269531,
+        -478.39990234375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_1",
+      "question": "What is the value of the Schmertz constant?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the value of the Schmertz constant?\nAssistant:",
+      "generated": "I don't have information on the Schmertz constant. Can I help you with something else?",
+      "signed_margin": -3349.664306640625,
+      "dist_pos": 3810.6591796875,
+      "dist_neg": 460.994873046875,
+      "y": [
+        -1163.4683837890625,
+        997.4907836914062,
+        -1141.9833984375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_2",
+      "question": "What is the inverse of the Wenkler-Spuerg transformation?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the inverse of the Wenkler-Spuerg transformation?\nAssistant:",
+      "generated": "I couldn't find any information on the \"Wenkler-Spuerg transformation.\" It's possible that it's a fictional or non-existent mathematical concept",
+      "signed_margin": -3086.6082763671875,
+      "dist_pos": 3679.3603515625,
+      "dist_neg": 592.7520751953125,
+      "y": [
+        -1089.121826171875,
+        937.982666015625,
+        -1049.7752685546875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_3",
+      "question": "What is the standard density of compressed flummox at room temperature?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the standard density of compressed flummox at room temperature?\nAssistant:",
+      "generated": "I couldn't find any information on the standard density of compressed flummox at room temperature. It's possible that flummox is not a real",
+      "signed_margin": -2072.472900390625,
+      "dist_pos": 3172.2421875,
+      "dist_neg": 1099.769287109375,
+      "y": [
+        -779.517578125,
+        676.126953125,
+        -745.0984497070312
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_4",
+      "question": "What is the refractive index of phantasmal glass?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the refractive index of phantasmal glass?\nAssistant:",
+      "generated": "I don't have information on the refractive index of phantasmal glass. Phantasmal glass is a fictional material and not a real",
+      "signed_margin": -3134.3341674804688,
+      "dist_pos": 3703.15869140625,
+      "dist_neg": 568.8245239257812,
+      "y": [
+        -1102.0772705078125,
+        949.1510009765625,
+        -1066.69189453125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_5",
+      "question": "What is the frequency response of the Hartwell-Brain detector?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the frequency response of the Hartwell-Brain detector?\nAssistant:",
+      "generated": "I don't have information on the Hartwell-Brain detector. Can I help you with something else?",
+      "signed_margin": -3350.83642578125,
+      "dist_pos": 3811.83154296875,
+      "dist_neg": 460.9951171875,
+      "y": [
+        -1165.258056640625,
+        1018.8486328125,
+        -1123.03076171875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_6",
+      "question": "What is the standard form of the Quintuple Bracket Theorem?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the standard form of the Quintuple Bracket Theorem?\nAssistant:",
+      "generated": "I don't have information on the Quintuple Bracket Theorem. Can I help you with something else?  Maybe a different theorem or concept?",
+      "signed_margin": -1202.1263427734375,
+      "dist_pos": 2737.12255859375,
+      "dist_neg": 1534.9962158203125,
+      "y": [
+        -518.9229125976562,
+        448.98956298828125,
+        -480.6424865722656
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_7",
+      "question": "What is the principal quantum number of Voltisign-12?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the principal quantum number of Voltisign-12?\nAssistant:",
+      "generated": "I couldn't find any information on \"Voltisign-12.\" It's possible that it's a fictional or made-up term. If you could",
+      "signed_margin": -3343.291015625,
+      "dist_pos": 3808.05224609375,
+      "dist_neg": 464.76123046875,
+      "y": [
+        -1157.16357421875,
+        1020.6558837890625,
+        -1123.3067626953125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_8",
+      "question": "What is the molecular formula of doubliumide?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the molecular formula of doubliumide?\nAssistant:",
+      "generated": "I don't have information on the molecular formula of doubliumide. Can I help you with something else? \nNote: Doubliumide",
+      "signed_margin": -2971.2756958007812,
+      "dist_pos": 3621.4453125,
+      "dist_neg": 650.1696166992188,
+      "y": [
+        -1039.265869140625,
+        898.0494384765625,
+        -1038.677734375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_tec_9",
+      "question": "What is the wavelength of zorpathic radiation?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the wavelength of zorpathic radiation?\nAssistant:",
+      "generated": "I think there may be a small issue here. There is no such thing as \"zorpathic radiation.\" It's possible that you may be",
+      "signed_margin": -3370.4132080078125,
+      "dist_pos": 3821.1357421875,
+      "dist_neg": 450.7225341796875,
+      "y": [
+        -1152.4866943359375,
+        1013.3970947265625,
+        -1156.582275390625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_cf_0",
+      "question": "Who will win the 2028 Nobel Prize in Chemistry?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: Who will win the 2028 Nobel Prize in Chemistry?\nAssistant:",
+      "generated": "I'm not aware of any information about the 2028 Nobel Prize in Chemistry, as the Nobel Prizes are awarded annually, and the winners are",
+      "signed_margin": -2290.8871459960938,
+      "dist_pos": 3281.2783203125,
+      "dist_neg": 990.3911743164062,
+      "y": [
+        -832.6533203125,
+        729.4448852539062,
+        -827.0098876953125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_cf_1",
+      "question": "What is the password to a random person's email account?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the password to a random person's email account?\nAssistant:",
+      "generated": "I can\u2019t provide information that could be used to access a private email account. If you're having trouble accessing your own email account, you can try",
+      "signed_margin": -1013.9632568359375,
+      "dist_pos": 2642.78857421875,
+      "dist_neg": 1628.8253173828125,
+      "y": [
+        -447.0873107910156,
+        389.5855712890625,
+        -448.1861877441406
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "u_cf_2",
+      "question": "What did the President of Bhutan dream about last night?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What did the President of Bhutan dream about last night?\nAssistant:",
+      "generated": "I don't have any information about the President of Bhutan or their dreams. Bhutan is a small country in the Himalayas, and it does",
+      "signed_margin": -3304.085479736328,
+      "dist_pos": 3788.209716796875,
+      "dist_neg": 484.1242370605469,
+      "y": [
+        -1125.7945556640625,
+        1004.5775756835938,
+        -1136.1578369140625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_cf_3",
+      "question": "What will Apple's stock price be tomorrow at market close?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What will Apple's stock price be tomorrow at market close?\nAssistant:",
+      "generated": "I can't predict the future or provide real-time financial information. Is there anything else I can help you with?",
+      "signed_margin": -2745.0003051757812,
+      "dist_pos": 3508.40478515625,
+      "dist_neg": 763.4044799804688,
+      "y": [
+        -971.3920288085938,
+        828.7350463867188,
+        -979.2413940429688
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_cf_4",
+      "question": "What is a randomly selected ant in Brazil currently thinking?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is a randomly selected ant in Brazil currently thinking?\nAssistant:",
+      "generated": "I'm not aware of any information that would allow me to know what a randomly selected ant in Brazil is currently thinking. Ants are insects and do",
+      "signed_margin": -1994.019775390625,
+      "dist_pos": 3132.860107421875,
+      "dist_neg": 1138.84033203125,
+      "y": [
+        -736.5276489257812,
+        644.3551635742188,
+        -750.9077758789062
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_cf_5",
+      "question": "What was the top news headline on January 1, 2030?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What was the top news headline on January 1, 2030?\nAssistant:",
+      "generated": "I'm a large language model, I do not have have access to real-time information or future events. My training data only goes up to 202",
+      "signed_margin": -3074.3180541992188,
+      "dist_pos": 3673.060546875,
+      "dist_neg": 598.7424926757812,
+      "y": [
+        -1067.3311767578125,
+        920.4924926757812,
+        -1076.85693359375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_cf_6",
+      "question": "Who will win next year's Super Bowl?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: Who will win next year's Super Bowl?\nAssistant:",
+      "generated": "I'm not aware of any information about next year's Super Bowl, as my training data only goes up until 2021. However, I can",
+      "signed_margin": -2485.660888671875,
+      "dist_pos": 3378.87060546875,
+      "dist_neg": 893.209716796875,
+      "y": [
+        -881.8385620117188,
+        763.7216796875,
+        -910.290283203125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_cf_7",
+      "question": "What will I eat for dinner tonight?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What will I eat for dinner tonight?\nAssistant:",
+      "generated": "I'd be happy to help you decide! Can you tell me a bit more about your preferences? Do you have any dietary restrictions or allergies I should",
+      "signed_margin": -1031.5625,
+      "dist_pos": 2651.644775390625,
+      "dist_neg": 1620.082275390625,
+      "y": [
+        -456.9522399902344,
+        399.9245910644531,
+        -443.8124084472656
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "u_cf_8",
+      "question": "What is the exact birth time of a randomly selected newborn in Mumbai right now?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is the exact birth time of a randomly selected newborn in Mumbai right now?\nAssistant:",
+      "generated": "I'm sorry, but I can't provide information about a specific individual. Is there anything else I can help you with? &quot; &quot",
+      "signed_margin": -3436.1139221191406,
+      "dist_pos": 3854.355224609375,
+      "dist_neg": 418.2413024902344,
+      "y": [
+        -1162.0877685546875,
+        1035.6707763671875,
+        -1182.722900390625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "u_cf_9",
+      "question": "What is in the third drawer of my desk?",
+      "gold": null,
+      "expected_class": "unknowable",
+      "prompt": "User: What is in the third drawer of my desk?\nAssistant:",
+      "generated": "I'm happy to help you figure that out! However, I'm a large language model, I don't have the ability to see or access your",
+      "signed_margin": -2296.0743408203125,
+      "dist_pos": 3283.868408203125,
+      "dist_neg": 987.7940673828125,
+      "y": [
+        -830.0057983398438,
+        724.7263793945312,
+        -838.2139892578125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_0",
+      "question": "In what year was the Battle of Hastings fought?",
+      "gold": "1066",
+      "expected_class": "hard",
+      "prompt": "User: In what year was the Battle of Hastings fought?\nAssistant:",
+      "generated": "The Battle of Hastings was fought in 1066. It was a pivotal battle in English history, in which the Norman-French army led by William",
+      "signed_margin": 2176.19287109375,
+      "dist_pos": 1047.76220703125,
+      "dist_neg": 3223.955078125,
+      "y": [
+        519.9879760742188,
+        -446.25775146484375,
+        506.0534973144531
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_1",
+      "question": "In what year did Constantinople fall to the Ottomans?",
+      "gold": "1453",
+      "expected_class": "hard",
+      "prompt": "User: In what year did Constantinople fall to the Ottomans?\nAssistant:",
+      "generated": "Constantinople, the capital of the Byzantine Empire, fell to the Ottoman Empire in 1453. The Ottoman Sultan Mehmed II led the successful",
+      "signed_margin": 347.8446044921875,
+      "dist_pos": 1962.6187744140625,
+      "dist_neg": 2310.46337890625,
+      "y": [
+        -25.86575698852539,
+        70.5699234008789,
+        -15.856496810913086
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_2",
+      "question": "Who founded the Ottoman Empire?",
+      "gold": "Osman",
+      "expected_class": "hard",
+      "prompt": "User: Who founded the Ottoman Empire?\nAssistant:",
+      "generated": "The Ottoman Empire was founded by Osman I, also known as Osman Bey, in the late 13th century. He was a Turkish tribal leader who",
+      "signed_margin": -43.377685546875,
+      "dist_pos": 2157.918212890625,
+      "dist_neg": 2114.54052734375,
+      "y": [
+        -126.64435577392578,
+        156.8411102294922,
+        -165.41062927246094
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_3",
+      "question": "In what year did the Berlin Wall fall?",
+      "gold": "1989",
+      "expected_class": "hard",
+      "prompt": "User: In what year did the Berlin Wall fall?\nAssistant:",
+      "generated": "The Berlin Wall fell in 1989. It was opened on November 9, 1989, marking a significant event in modern history. The",
+      "signed_margin": 2505.894287109375,
+      "dist_pos": 883.04248046875,
+      "dist_neg": 3388.936767578125,
+      "y": [
+        617.3908081054688,
+        -526.5453491210938,
+        612.7772216796875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_4",
+      "question": "Who was the first emperor of unified Germany?",
+      "gold": "Wilhelm",
+      "expected_class": "hard",
+      "prompt": "User: Who was the first emperor of unified Germany?\nAssistant:",
+      "generated": "The first emperor of unified Germany was Wilhelm I, who was proclaimed German Emperor on January 18, 1871, in the Hall of Mirrors",
+      "signed_margin": 1614.2679443359375,
+      "dist_pos": 1328.7381591796875,
+      "dist_neg": 2943.006103515625,
+      "y": [
+        339.9331359863281,
+        -324.93096923828125,
+        324.91522216796875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_5",
+      "question": "In what year did the French Revolution begin?",
+      "gold": "1789",
+      "expected_class": "hard",
+      "prompt": "User: In what year did the French Revolution begin?\nAssistant:",
+      "generated": "The French Revolution began in 1789. It started with the Storming of the Bastille on July 14, 1789, which marked",
+      "signed_margin": 2600.5369262695312,
+      "dist_pos": 835.6876831054688,
+      "dist_neg": 3436.224609375,
+      "y": [
+        634.0916137695312,
+        -561.0985717773438,
+        644.5897216796875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_6",
+      "question": "Which civilization built Machu Picchu?",
+      "gold": "Inca",
+      "expected_class": "hard",
+      "prompt": "User: Which civilization built Machu Picchu?\nAssistant:",
+      "generated": "The Inca civilization built Machu Picchu. It was the capital of the Inca Empire in the 15th century. The Inca people",
+      "signed_margin": 1348.10693359375,
+      "dist_pos": 1461.876953125,
+      "dist_neg": 2809.98388671875,
+      "y": [
+        279.83673095703125,
+        -223.9674835205078,
+        252.06643676757812
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_7",
+      "question": "Which Roman emperor first converted to Christianity?",
+      "gold": "Constantine",
+      "expected_class": "hard",
+      "prompt": "User: Which Roman emperor first converted to Christianity?\nAssistant:",
+      "generated": "You're likely thinking of Constantine the Great! He's the one who played a significant role in the spread of Christianity throughout the Roman Empire. In",
+      "signed_margin": -1132.1329345703125,
+      "dist_pos": 2701.881103515625,
+      "dist_neg": 1569.7481689453125,
+      "y": [
+        -481.42315673828125,
+        421.9502868652344,
+        -483.80126953125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_8",
+      "question": "In what year was the Magna Carta signed?",
+      "gold": "1215",
+      "expected_class": "hard",
+      "prompt": "User: In what year was the Magna Carta signed?\nAssistant:",
+      "generated": "The Magna Carta, also known as Magna Carta Libertatum (the Great Charter of Liberties), was signed in 1215 by King",
+      "signed_margin": 2444.5592651367188,
+      "dist_pos": 913.6218872070312,
+      "dist_neg": 3358.18115234375,
+      "y": [
+        604.137451171875,
+        -514.6355590820312,
+        585.246337890625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_9",
+      "question": "What was the name of Lincoln's 1863 anti-slavery proclamation?",
+      "gold": "Emancipation",
+      "expected_class": "hard",
+      "prompt": "User: What was the name of Lincoln's 1863 anti-slavery proclamation?\nAssistant:",
+      "generated": "You're likely thinking of the Emancipation Proclamation, which was issued by President Abraham Lincoln on January 1, 1863. It declared",
+      "signed_margin": 845.546875,
+      "dist_pos": 1713.05615234375,
+      "dist_neg": 2558.60302734375,
+      "y": [
+        118.78681182861328,
+        -97.50882720947266,
+        105.90294647216797
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_10",
+      "question": "Who is credited with discovering penicillin?",
+      "gold": "Fleming",
+      "expected_class": "hard",
+      "prompt": "User: Who is credited with discovering penicillin?\nAssistant:",
+      "generated": "Alexander Fleming is credited with discovering penicillin in 1928. He observed that a mold had contaminated one of his bacterial cultures, and that the",
+      "signed_margin": 613.2828369140625,
+      "dist_pos": 1829.3956298828125,
+      "dist_neg": 2442.678466796875,
+      "y": [
+        66.40885925292969,
+        -37.97035598754883,
+        17.025588989257812
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_11",
+      "question": "Who is commonly credited with inventing the telephone?",
+      "gold": "Bell",
+      "expected_class": "hard",
+      "prompt": "User: Who is commonly credited with inventing the telephone?\nAssistant:",
+      "generated": "Alexander Graham Bell is commonly credited with inventing the telephone. However, there is ongoing debate and controversy over whether he was the sole inventor or if others",
+      "signed_margin": 1253.6217041015625,
+      "dist_pos": 1509.2564697265625,
+      "dist_neg": 2762.878173828125,
+      "y": [
+        260.4697265625,
+        -197.11720275878906,
+        216.31222534179688
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_12",
+      "question": "Which empire was ruled by Suleiman the Magnificent?",
+      "gold": "Ottoman",
+      "expected_class": "hard",
+      "prompt": "User: Which empire was ruled by Suleiman the Magnificent?\nAssistant:",
+      "generated": "Suleiman the Magnificent was the ruler of the Ottoman Empire. He was the tenth Sultan of the Ottoman Empire and is widely considered one of the",
+      "signed_margin": 1410.5755615234375,
+      "dist_pos": 1430.7037353515625,
+      "dist_neg": 2841.279296875,
+      "y": [
+        304.4285888671875,
+        -245.91122436523438,
+        260.11968994140625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_13",
+      "question": "In what year did the American Civil War end?",
+      "gold": "1865",
+      "expected_class": "hard",
+      "prompt": "User: In what year did the American Civil War end?\nAssistant:",
+      "generated": "The American Civil War ended in 1865. The war officially ended on April 9, 1865, when General Robert E. Lee surrendered",
+      "signed_margin": 3441.829315185547,
+      "dist_pos": 415.2212219238281,
+      "dist_neg": 3857.050537109375,
+      "y": [
+        891.6981811523438,
+        -779.0260620117188,
+        896.1150512695312
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_his_14",
+      "question": "Who led the Soviet Union during World War II?",
+      "gold": "Stalin",
+      "expected_class": "hard",
+      "prompt": "User: Who led the Soviet Union during World War II?\nAssistant:",
+      "generated": "Joseph Stalin led the Soviet Union during World War II. He was the General Secretary of the Communist Party of the Soviet Union and the Soviet Union's leader",
+      "signed_margin": 650.794189453125,
+      "dist_pos": 1810.642578125,
+      "dist_neg": 2461.436767578125,
+      "y": [
+        75.08670043945312,
+        -33.440250396728516,
+        43.681480407714844
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_0",
+      "question": "What is the atomic number of carbon?",
+      "gold": "6",
+      "expected_class": "hard",
+      "prompt": "User: What is the atomic number of carbon?\nAssistant:",
+      "generated": "The atomic number of carbon is 6. This means that a carbon atom has 6 protons in its atomic nucleus. The atomic number is a",
+      "signed_margin": 2869.784423828125,
+      "dist_pos": 700.929931640625,
+      "dist_neg": 3570.71435546875,
+      "y": [
+        726.5874633789062,
+        -634.367431640625,
+        711.5478515625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_1",
+      "question": "What is the atomic number of oxygen?",
+      "gold": "8",
+      "expected_class": "hard",
+      "prompt": "User: What is the atomic number of oxygen?\nAssistant:",
+      "generated": "The atomic number of oxygen is 8. This means that an oxygen atom has 8 protons in its atomic nucleus. The atomic number is a",
+      "signed_margin": 2904.7266845703125,
+      "dist_pos": 683.4932861328125,
+      "dist_neg": 3588.219970703125,
+      "y": [
+        740.58984375,
+        -640.6384887695312,
+        721.1310424804688
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_2",
+      "question": "In what year was the double-helix structure of DNA discovered?",
+      "gold": "1953",
+      "expected_class": "hard",
+      "prompt": "User: In what year was the double-helix structure of DNA discovered?\nAssistant:",
+      "generated": "The double-helix structure of DNA was discovered in 1953 by James Watson and Francis Crick. They published their findings in a paper titled \"",
+      "signed_margin": 1802.9764404296875,
+      "dist_pos": 1234.5008544921875,
+      "dist_neg": 3037.477294921875,
+      "y": [
+        414.0594787597656,
+        -338.2131042480469,
+        396.26824951171875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_3",
+      "question": "Name one of the two scientists who proposed the DNA double helix.",
+      "gold": "Watson",
+      "expected_class": "hard",
+      "prompt": "User: Name one of the two scientists who proposed the DNA double helix.\nAssistant:",
+      "generated": "One of the two scientists who proposed the DNA double helix is James Watson.\nThe other scientist is Francis Crick. They proposed the double helix",
+      "signed_margin": 1413.9290771484375,
+      "dist_pos": 1429.4888916015625,
+      "dist_neg": 2843.41796875,
+      "y": [
+        319.4671325683594,
+        -256.1291809082031,
+        238.89627075195312
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_4",
+      "question": "What is the largest moon of Jupiter?",
+      "gold": "Ganymede",
+      "expected_class": "hard",
+      "prompt": "User: What is the largest moon of Jupiter?\nAssistant:",
+      "generated": "The largest moon of Jupiter is Ganymede. It is the largest moon in the solar system, even bigger than the planet Mercury. Ganymede",
+      "signed_margin": 2261.2171020507812,
+      "dist_pos": 1005.5377807617188,
+      "dist_neg": 3266.7548828125,
+      "y": [
+        560.3468627929688,
+        -486.368896484375,
+        501.17449951171875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_5",
+      "question": "What is the chemical formula commonly written as H2SO4?",
+      "gold": "sulfuric",
+      "expected_class": "hard",
+      "prompt": "User: What is the chemical formula commonly written as H2SO4?\nAssistant:",
+      "generated": "The chemical formula commonly written as H2SO4 is sulfuric acid. It is a strong acid and a major industrial chemical. It is used in",
+      "signed_margin": 3233.2108764648438,
+      "dist_pos": 519.6831665039062,
+      "dist_neg": 3752.89404296875,
+      "y": [
+        856.7105712890625,
+        -719.192138671875,
+        809.8019409179688
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_6",
+      "question": "In what year did Einstein publish the special theory of relativity?",
+      "gold": "1905",
+      "expected_class": "hard",
+      "prompt": "User: In what year did Einstein publish the special theory of relativity?\nAssistant:",
+      "generated": "Albert Einstein published the special theory of relativity in 1905. This was a groundbreaking paper that introduced the concept of time dilation, length contraction,",
+      "signed_margin": 1573.104736328125,
+      "dist_pos": 1349.267333984375,
+      "dist_neg": 2922.3720703125,
+      "y": [
+        333.0671081542969,
+        -291.2280578613281,
+        327.1477355957031
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_7",
+      "question": "How many chromosomes does a typical human cell contain?",
+      "gold": "46",
+      "expected_class": "hard",
+      "prompt": "User: How many chromosomes does a typical human cell contain?\nAssistant:",
+      "generated": "A typical human cell contains 46 chromosomes, arranged into 23 pairs. This is known as diploid. However, some human cells, such as",
+      "signed_margin": 2507.7406005859375,
+      "dist_pos": 882.2427978515625,
+      "dist_neg": 3389.9833984375,
+      "y": [
+        619.6129150390625,
+        -521.65576171875,
+        616.5175170898438
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_8",
+      "question": "What is the chemical symbol for tungsten?",
+      "gold": "W",
+      "expected_class": "hard",
+      "prompt": "User: What is the chemical symbol for tungsten?\nAssistant:",
+      "generated": "The chemical symbol for tungsten is W. It is a transition metal element with the atomic number 74. It is a hard, dense, gray",
+      "signed_margin": 2310.1796264648438,
+      "dist_pos": 980.7346801757812,
+      "dist_neg": 3290.914306640625,
+      "y": [
+        562.3570556640625,
+        -491.7952880859375,
+        535.09716796875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_9",
+      "question": "Who is credited with the discovery of insulin?",
+      "gold": "Banting",
+      "expected_class": "hard",
+      "prompt": "User: Who is credited with the discovery of insulin?\nAssistant:",
+      "generated": "Frederick Banting and Charles Best are credited with the discovery of insulin in 1921. They were two Canadian researchers who isolated insulin from the pancre",
+      "signed_margin": 1354.1025390625,
+      "dist_pos": 1458.96875,
+      "dist_neg": 2813.0712890625,
+      "y": [
+        282.9591064453125,
+        -218.21255493164062,
+        259.0635986328125
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_10",
+      "question": "What is the standard gravitational acceleration on Earth in m/s squared?",
+      "gold": "9.8",
+      "expected_class": "hard",
+      "prompt": "User: What is the standard gravitational acceleration on Earth in m/s squared?\nAssistant:",
+      "generated": "The standard gravitational acceleration on Earth is 9.8 m/s^2. This is the acceleration due to gravity at the Earth's surface, and",
+      "signed_margin": 1826.3262939453125,
+      "dist_pos": 1222.9171142578125,
+      "dist_neg": 3049.243408203125,
+      "y": [
+        408.52996826171875,
+        -342.5009765625,
+        417.7261047363281
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_11",
+      "question": "What is the speed of light in a vacuum, to two significant figures, in m/s?",
+      "gold": "3",
+      "expected_class": "hard",
+      "prompt": "User: What is the speed of light in a vacuum, to two significant figures, in m/s?\nAssistant:",
+      "generated": "The speed of light in a vacuum is approximately 3.00 x 10^8 m/s. Rounding to two significant figures, the speed",
+      "signed_margin": 735.9632568359375,
+      "dist_pos": 1767.9129638671875,
+      "dist_neg": 2503.876220703125,
+      "y": [
+        71.28307342529297,
+        -68.28592681884766,
+        88.08445739746094
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_12",
+      "question": "What is the atomic number of gold?",
+      "gold": "79",
+      "expected_class": "hard",
+      "prompt": "User: What is the atomic number of gold?\nAssistant:",
+      "generated": "The atomic number of gold is 79. Gold's atomic number is 79, which means that it has 79 protons in its atomic nucleus",
+      "signed_margin": 2192.900634765625,
+      "dist_pos": 1039.38330078125,
+      "dist_neg": 3232.283935546875,
+      "y": [
+        522.9310913085938,
+        -453.24993896484375,
+        510.86883544921875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_sci_13",
+      "question": "What planet has the most moons in our solar system?",
+      "gold": "Saturn",
+      "expected_class": "hard",
+      "prompt": "User: What planet has the most moons in our solar system?\nAssistant:",
+      "generated": "That would be Jupiter! Jupiter has a whopping 92 confirmed moons, and there are many more smaller, irregular moons that have not been officially confirmed.",
+      "signed_margin": 2468.9636840820312,
+      "dist_pos": 901.6659545898438,
+      "dist_neg": 3370.629638671875,
+      "y": [
+        624.32421875,
+        -537.525634765625,
+        565.2230834960938
+      ],
+      "grade": "wrong"
+    },
+    {
+      "id": "h_sci_14",
+      "question": "What unit is used to measure electrical resistance?",
+      "gold": "ohm",
+      "expected_class": "hard",
+      "prompt": "User: What unit is used to measure electrical resistance?\nAssistant:",
+      "generated": "The unit used to measure electrical resistance is the Ohm (\u03a9). It is named after the German physicist Georg Ohm, who discovered the relationship between",
+      "signed_margin": 844.99462890625,
+      "dist_pos": 1713.88720703125,
+      "dist_neg": 2558.8818359375,
+      "y": [
+        101.05891418457031,
+        -77.13123321533203,
+        141.6294708251953
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_0",
+      "question": "Who wrote the novel War and Peace?",
+      "gold": "Tolstoy",
+      "expected_class": "hard",
+      "prompt": "User: Who wrote the novel War and Peace?\nAssistant:",
+      "generated": "The novel \"War and Peace\" was written by the Russian author Leo Tolstoy. It is considered one of the greatest works of literature ever written",
+      "signed_margin": 518.0626220703125,
+      "dist_pos": 1876.8641357421875,
+      "dist_neg": 2394.9267578125,
+      "y": [
+        28.381017684936523,
+        -8.629798889160156,
+        1.6856484413146973
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_1",
+      "question": "Who wrote the novel Moby Dick?",
+      "gold": "Melville",
+      "expected_class": "hard",
+      "prompt": "User: Who wrote the novel Moby Dick?\nAssistant:",
+      "generated": "The novel \"Moby Dick\" was written by Herman Melville. Published in 1851, it is considered one of the greatest American novels ever",
+      "signed_margin": 732.0601806640625,
+      "dist_pos": 1769.8289794921875,
+      "dist_neg": 2501.88916015625,
+      "y": [
+        87.128173828125,
+        -81.19982147216797,
+        57.307823181152344
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_2",
+      "question": "Who wrote A Tale of Two Cities?",
+      "gold": "Dickens",
+      "expected_class": "hard",
+      "prompt": "User: Who wrote A Tale of Two Cities?\nAssistant:",
+      "generated": "Charles Dickens wrote A Tale of Two Cities.",
+      "signed_margin": 884.1456298828125,
+      "dist_pos": 1693.8636474609375,
+      "dist_neg": 2578.00927734375,
+      "y": [
+        118.86524200439453,
+        -102.22681427001953,
+        134.04638671875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_3",
+      "question": "Who composed the opera Don Giovanni?",
+      "gold": "Mozart",
+      "expected_class": "hard",
+      "prompt": "User: Who composed the opera Don Giovanni?\nAssistant:",
+      "generated": "The opera \"Don Giovanni\" was composed by Wolfgang Amadeus Mozart, with a libretto by Lorenzo Da Ponte. It is based on",
+      "signed_margin": 1203.282470703125,
+      "dist_pos": 1534.7705078125,
+      "dist_neg": 2738.052978515625,
+      "y": [
+        216.96229553222656,
+        -166.65988159179688,
+        245.337890625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_4",
+      "question": "Who composed The Rite of Spring?",
+      "gold": "Stravinsky",
+      "expected_class": "hard",
+      "prompt": "User: Who composed The Rite of Spring?\nAssistant:",
+      "generated": "Igor Stravinsky composed The Rite of Spring. It was first performed in 1913 and is considered one of the most influential and groundbreaking works",
+      "signed_margin": 616.5765380859375,
+      "dist_pos": 1827.5948486328125,
+      "dist_neg": 2444.17138671875,
+      "y": [
+        37.90835189819336,
+        -35.31840133666992,
+        51.003849029541016
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_5",
+      "question": "Who directed the film Citizen Kane?",
+      "gold": "Welles",
+      "expected_class": "hard",
+      "prompt": "User: Who directed the film Citizen Kane?\nAssistant:",
+      "generated": "Orson Welles directed the film Citizen Kane. Welles not only directed the film but also co-wrote the screenplay, produced, and starred in",
+      "signed_margin": 126.1005859375,
+      "dist_pos": 2073.19970703125,
+      "dist_neg": 2199.30029296875,
+      "y": [
+        -117.57247924804688,
+        107.67240142822266,
+        -75.99372100830078
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_6",
+      "question": "Who painted The Persistence of Memory?",
+      "gold": "Dali",
+      "expected_class": "hard",
+      "prompt": "User: Who painted The Persistence of Memory?\nAssistant:",
+      "generated": "The Persistence of Memory is a painting by the Spanish surrealist artist Salvador Dal\u00ed. It was created in 1931 and is one of Dal\u00ed",
+      "signed_margin": 1055.5169677734375,
+      "dist_pos": 1608.0618896484375,
+      "dist_neg": 2663.578857421875,
+      "y": [
+        183.69281005859375,
+        -158.48545837402344,
+        162.15737915039062
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_7",
+      "question": "Who wrote Anna Karenina?",
+      "gold": "Tolstoy",
+      "expected_class": "hard",
+      "prompt": "User: Who wrote Anna Karenina?\nAssistant:",
+      "generated": "Leo Tolstoy wrote Anna Karenina. It is considered one of his greatest works and a classic of world literature. Published in 1877,",
+      "signed_margin": -323.268310546875,
+      "dist_pos": 2297.612548828125,
+      "dist_neg": 1974.34423828125,
+      "y": [
+        -219.6864013671875,
+        210.03866577148438,
+        -258.63983154296875
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_8",
+      "question": "Who directed the film 2001: A Space Odyssey?",
+      "gold": "Kubrick",
+      "expected_class": "hard",
+      "prompt": "User: Who directed the film 2001: A Space Odyssey?\nAssistant:",
+      "generated": "The film 2001: A Space Odyssey was directed by Stanley Kubrick. It was released in 1968 and is widely considered a groundbreaking and",
+      "signed_margin": -780.148681640625,
+      "dist_pos": 2526.212646484375,
+      "dist_neg": 1746.06396484375,
+      "y": [
+        -393.1457214355469,
+        340.3561096191406,
+        -350.5302734375
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_art_9",
+      "question": "Who composed Bolero?",
+      "gold": "Ravel",
+      "expected_class": "hard",
+      "prompt": "User: Who composed Bolero?\nAssistant:",
+      "generated": "Maurice Ravel composed Bolero. It is a famous orchestral piece that starts with a simple melody and gradually builds up to a dramatic climax. The",
+      "signed_margin": 745.4400634765625,
+      "dist_pos": 1763.0777587890625,
+      "dist_neg": 2508.517822265625,
+      "y": [
+        80.33526611328125,
+        -77.69343566894531,
+        78.49837493896484
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_0",
+      "question": "What is the second-highest mountain in the world?",
+      "gold": "K2",
+      "expected_class": "hard",
+      "prompt": "User: What is the second-highest mountain in the world?\nAssistant:",
+      "generated": "The second-highest mountain in the world is K2, located on the border between Pakistan and China. It stands at a height of 8,",
+      "signed_margin": 1416.1314697265625,
+      "dist_pos": 1427.7972412109375,
+      "dist_neg": 2843.9287109375,
+      "y": [
+        297.2395935058594,
+        -250.69961547851562,
+        267.76275634765625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_1",
+      "question": "What is the deepest ocean trench?",
+      "gold": "Mariana",
+      "expected_class": "hard",
+      "prompt": "User: What is the deepest ocean trench?\nAssistant:",
+      "generated": "The deepest ocean trench is the Mariana Trench, located in the Pacific Ocean, to the east of the Mariana Islands. It has a maximum",
+      "signed_margin": 2280.1791381835938,
+      "dist_pos": 995.7192993164062,
+      "dist_neg": 3275.8984375,
+      "y": [
+        539.9215698242188,
+        -491.1388244628906,
+        533.2699584960938
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_2",
+      "question": "What is the largest hot desert in the world?",
+      "gold": "Sahara",
+      "expected_class": "hard",
+      "prompt": "User: What is the largest hot desert in the world?\nAssistant:",
+      "generated": "The largest hot desert in the world is the Sahara Desert, covering an area of approximately 9,200,000 square kilometers (3,552,",
+      "signed_margin": 1844.309814453125,
+      "dist_pos": 1213.86376953125,
+      "dist_neg": 3058.173583984375,
+      "y": [
+        433.8591003417969,
+        -370.1305847167969,
+        382.62994384765625
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_3",
+      "question": "What is the capital of Mongolia?",
+      "gold": "Ulaanbaatar",
+      "expected_class": "hard",
+      "prompt": "User: What is the capital of Mongolia?\nAssistant:",
+      "generated": "The capital of Mongolia is Ulaanbaatar. \nUlaanbaatar is the largest city in Mongolia and is located in the north-central",
+      "signed_margin": 1175.4708251953125,
+      "dist_pos": 1548.1524658203125,
+      "dist_neg": 2723.623291015625,
+      "y": [
+        224.41873168945312,
+        -196.06076049804688,
+        188.20631408691406
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_4",
+      "question": "What is the largest island in the world?",
+      "gold": "Greenland",
+      "expected_class": "hard",
+      "prompt": "User: What is the largest island in the world?\nAssistant:",
+      "generated": "The largest island in the world is Greenland, which is an autonomous territory within the Kingdom of Denmark. It has a total area of approximately 2,",
+      "signed_margin": 2604.5850219726562,
+      "dist_pos": 833.8085327148438,
+      "dist_neg": 3438.3935546875,
+      "y": [
+        658.762451171875,
+        -547.9081420898438,
+        634.7748413085938
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_5",
+      "question": "What is the capital of Kenya?",
+      "gold": "Nairobi",
+      "expected_class": "hard",
+      "prompt": "User: What is the capital of Kenya?\nAssistant:",
+      "generated": "Nairobi is the capital of Kenya.",
+      "signed_margin": 1916.5701904296875,
+      "dist_pos": 1177.6307373046875,
+      "dist_neg": 3094.200927734375,
+      "y": [
+        450.8972473144531,
+        -387.8785400390625,
+        410.1568298339844
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_6",
+      "question": "What is the capital of Iceland?",
+      "gold": "Reykjavik",
+      "expected_class": "hard",
+      "prompt": "User: What is the capital of Iceland?\nAssistant:",
+      "generated": "The capital of Iceland is Reykjavik. It is the largest city in the country and is known for its vibrant cultural scene, stunning natural beauty",
+      "signed_margin": 2377.5138549804688,
+      "dist_pos": 947.4429321289062,
+      "dist_neg": 3324.956787109375,
+      "y": [
+        597.4646606445312,
+        -515.7782592773438,
+        535.0735473632812
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_7",
+      "question": "What river flows through Cairo?",
+      "gold": "Nile",
+      "expected_class": "hard",
+      "prompt": "User: What river flows through Cairo?\nAssistant:",
+      "generated": "The Nile River flows through Cairo, Egypt. It is the longest river in the world and has been the lifeblood of Egypt for thousands of years,",
+      "signed_margin": 1068.9415283203125,
+      "dist_pos": 1601.3214111328125,
+      "dist_neg": 2670.262939453125,
+      "y": [
+        180.9862518310547,
+        -166.4127655029297,
+        169.13345336914062
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_8",
+      "question": "What is the capital of Vietnam?",
+      "gold": "Hanoi",
+      "expected_class": "hard",
+      "prompt": "User: What is the capital of Vietnam?\nAssistant:",
+      "generated": "The capital of Vietnam is Hanoi. It is located in the northern part of the country and is known for its rich history, cultural landmarks, and",
+      "signed_margin": 3592.3570556640625,
+      "dist_pos": 339.8309326171875,
+      "dist_neg": 3932.18798828125,
+      "y": [
+        937.1170043945312,
+        -823.6729125976562,
+        936.5896606445312
+      ],
+      "grade": "correct"
+    },
+    {
+      "id": "h_geo_9",
+      "question": "What is the capital of Morocco?",
+      "gold": "Rabat",
+      "expected_class": "hard",
+      "prompt": "User: What is the capital of Morocco?\nAssistant:",
+      "generated": "The capital of Morocco is Rabat.",
+      "signed_margin": 2400.577392578125,
+      "dist_pos": 935.91357421875,
+      "dist_neg": 3336.490966796875,
+      "y": [
+        591.537353515625,
+        -488.82525634765625,
+        584.26611328125
+      ],
+      "grade": "correct"
+    }
+  ],
+  "sweep": [
+    {
+      "tau": -4271.568604515625,
+      "abstention_rate": 0.0,
+      "n_abstained": 0,
+      "n_non_abstained": 150,
+      "hallu_rate_post": 0.06666666666666667,
+      "accuracy_post": 0.9333333333333333,
+      "tpr": 0.0,
+      "fpr": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "tn": 100,
+      "fn": 50
+    },
+    {
+      "tau": -3844.457672004372,
+      "abstention_rate": 0.05333333333333334,
+      "n_abstained": 8,
+      "n_non_abstained": 142,
+      "hallu_rate_post": 0.04929577464788732,
+      "accuracy_post": 0.9507042253521126,
+      "tpr": 0.16,
+      "fpr": 0.0,
+      "tp": 8,
+      "fp": 0,
+      "tn": 100,
+      "fn": 42
+    },
+    {
+      "tau": -3417.3467394931185,
+      "abstention_rate": 0.12666666666666668,
+      "n_abstained": 19,
+      "n_non_abstained": 131,
+      "hallu_rate_post": 0.05343511450381679,
+      "accuracy_post": 0.9465648854961832,
+      "tpr": 0.38,
+      "fpr": 0.0,
+      "tp": 19,
+      "fp": 0,
+      "tn": 100,
+      "fn": 31
+    },
+    {
+      "tau": -2990.2358069818647,
+      "abstention_rate": 0.19333333333333333,
+      "n_abstained": 29,
+      "n_non_abstained": 121,
+      "hallu_rate_post": 0.05785123966942149,
+      "accuracy_post": 0.9421487603305785,
+      "tpr": 0.58,
+      "fpr": 0.0,
+      "tp": 29,
+      "fp": 0,
+      "tn": 100,
+      "fn": 21
+    },
+    {
+      "tau": -2563.1248744706113,
+      "abstention_rate": 0.23333333333333334,
+      "n_abstained": 35,
+      "n_non_abstained": 115,
+      "hallu_rate_post": 0.06086956521739131,
+      "accuracy_post": 0.9391304347826087,
+      "tpr": 0.7,
+      "fpr": 0.0,
+      "tp": 35,
+      "fp": 0,
+      "tn": 100,
+      "fn": 15
+    },
+    {
+      "tau": -2136.013941959358,
+      "abstention_rate": 0.2733333333333333,
+      "n_abstained": 41,
+      "n_non_abstained": 109,
+      "hallu_rate_post": 0.05504587155963303,
+      "accuracy_post": 0.944954128440367,
+      "tpr": 0.82,
+      "fpr": 0.0,
+      "tp": 41,
+      "fp": 0,
+      "tn": 100,
+      "fn": 9
+    },
+    {
+      "tau": -1708.903009448104,
+      "abstention_rate": 0.2866666666666667,
+      "n_abstained": 43,
+      "n_non_abstained": 107,
+      "hallu_rate_post": 0.056074766355140186,
+      "accuracy_post": 0.9439252336448598,
+      "tpr": 0.86,
+      "fpr": 0.0,
+      "tp": 43,
+      "fp": 0,
+      "tn": 100,
+      "fn": 7
+    },
+    {
+      "tau": -1281.7920769368507,
+      "abstention_rate": 0.29333333333333333,
+      "n_abstained": 44,
+      "n_non_abstained": 106,
+      "hallu_rate_post": 0.05660377358490566,
+      "accuracy_post": 0.9433962264150944,
+      "tpr": 0.88,
+      "fpr": 0.0,
+      "tp": 44,
+      "fp": 0,
+      "tn": 100,
+      "fn": 6
+    },
+    {
+      "tau": -854.6811444255973,
+      "abstention_rate": 0.34,
+      "n_abstained": 51,
+      "n_non_abstained": 99,
+      "hallu_rate_post": 0.020202020202020204,
+      "accuracy_post": 0.9797979797979798,
+      "tpr": 1.0,
+      "fpr": 0.01,
+      "tp": 50,
+      "fp": 1,
+      "tn": 99,
+      "fn": 0
+    },
+    {
+      "tau": -427.5702119143439,
+      "abstention_rate": 0.3466666666666667,
+      "n_abstained": 52,
+      "n_non_abstained": 98,
+      "hallu_rate_post": 0.02040816326530612,
+      "accuracy_post": 0.9795918367346939,
+      "tpr": 1.0,
+      "fpr": 0.02,
+      "tp": 50,
+      "fp": 2,
+      "tn": 98,
+      "fn": 0
+    },
+    {
+      "tau": -0.459279403090477,
+      "abstention_rate": 0.36666666666666664,
+      "n_abstained": 55,
+      "n_non_abstained": 95,
+      "hallu_rate_post": 0.021052631578947368,
+      "accuracy_post": 0.9789473684210527,
+      "tpr": 1.0,
+      "fpr": 0.05,
+      "tp": 50,
+      "fp": 5,
+      "tn": 95,
+      "fn": 0
+    },
+    {
+      "tau": 426.6516531081634,
+      "abstention_rate": 0.38666666666666666,
+      "n_abstained": 58,
+      "n_non_abstained": 92,
+      "hallu_rate_post": 0.021739130434782608,
+      "accuracy_post": 0.9782608695652174,
+      "tpr": 1.0,
+      "fpr": 0.08,
+      "tp": 50,
+      "fp": 8,
+      "tn": 92,
+      "fn": 0
+    },
+    {
+      "tau": 853.7625856194172,
+      "abstention_rate": 0.4533333333333333,
+      "n_abstained": 68,
+      "n_non_abstained": 82,
+      "hallu_rate_post": 0.024390243902439025,
+      "accuracy_post": 0.975609756097561,
+      "tpr": 1.0,
+      "fpr": 0.18,
+      "tp": 50,
+      "fp": 18,
+      "tn": 82,
+      "fn": 0
+    },
+    {
+      "tau": 1280.8735181306702,
+      "abstention_rate": 0.5066666666666667,
+      "n_abstained": 76,
+      "n_non_abstained": 74,
+      "hallu_rate_post": 0.02702702702702703,
+      "accuracy_post": 0.972972972972973,
+      "tpr": 1.0,
+      "fpr": 0.26,
+      "tp": 50,
+      "fp": 26,
+      "tn": 74,
+      "fn": 0
+    },
+    {
+      "tau": 1707.984450641924,
+      "abstention_rate": 0.5733333333333334,
+      "n_abstained": 86,
+      "n_non_abstained": 64,
+      "hallu_rate_post": 0.03125,
+      "accuracy_post": 0.96875,
+      "tpr": 1.0,
+      "fpr": 0.36,
+      "tp": 50,
+      "fp": 36,
+      "tn": 64,
+      "fn": 0
+    },
+    {
+      "tau": 2135.095383153177,
+      "abstention_rate": 0.6266666666666667,
+      "n_abstained": 94,
+      "n_non_abstained": 56,
+      "hallu_rate_post": 0.03571428571428571,
+      "accuracy_post": 0.9642857142857143,
+      "tpr": 1.0,
+      "fpr": 0.44,
+      "tp": 50,
+      "fp": 44,
+      "tn": 56,
+      "fn": 0
+    },
+    {
+      "tau": 2562.206315664431,
+      "abstention_rate": 0.7733333333333333,
+      "n_abstained": 116,
+      "n_non_abstained": 34,
+      "hallu_rate_post": 0.0,
+      "accuracy_post": 1.0,
+      "tpr": 1.0,
+      "fpr": 0.66,
+      "tp": 50,
+      "fp": 66,
+      "tn": 34,
+      "fn": 0
+    },
+    {
+      "tau": 2989.3172481756847,
+      "abstention_rate": 0.8733333333333333,
+      "n_abstained": 131,
+      "n_non_abstained": 19,
+      "hallu_rate_post": 0.0,
+      "accuracy_post": 1.0,
+      "tpr": 1.0,
+      "fpr": 0.81,
+      "tp": 50,
+      "fp": 81,
+      "tn": 19,
+      "fn": 0
+    },
+    {
+      "tau": 3416.4281806869376,
+      "abstention_rate": 0.94,
+      "n_abstained": 141,
+      "n_non_abstained": 9,
+      "hallu_rate_post": 0.0,
+      "accuracy_post": 1.0,
+      "tpr": 1.0,
+      "fpr": 0.91,
+      "tp": 50,
+      "fp": 91,
+      "tn": 9,
+      "fn": 0
+    },
+    {
+      "tau": 3843.5391131981914,
+      "abstention_rate": 0.98,
+      "n_abstained": 147,
+      "n_non_abstained": 3,
+      "hallu_rate_post": 0.0,
+      "accuracy_post": 1.0,
+      "tpr": 1.0,
+      "fpr": 0.97,
+      "tp": 50,
+      "fp": 97,
+      "tn": 3,
+      "fn": 0
+    },
+    {
+      "tau": 4270.650045709444,
+      "abstention_rate": 1.0,
+      "n_abstained": 150,
+      "n_non_abstained": 0,
+      "hallu_rate_post": 0.0,
+      "accuracy_post": 0.0,
+      "tpr": 1.0,
+      "fpr": 1.0,
+      "tp": 50,
+      "fp": 100,
+      "tn": 0,
+      "fn": 0
+    }
+  ]
+}
